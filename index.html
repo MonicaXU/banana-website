@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banana Bliss | Fresh Bananas Delivered</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="logo">🍌 Banana Bliss</div>
+        <nav>
+          <a href="#shop">Shop</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="cart-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Sweet. Fresh. Fast.</p>
+            <h1>Bananas that brighten every day.</h1>
+            <p class="hero-copy">
+              Shop premium bananas for smoothies, snacks, baking, and bulk orders.
+              Freshly packed and delivered to your door.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#shop">Buy Bananas</a>
+              <a class="btn btn-secondary" href="#contact">Wholesale Orders</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong>10k+</strong><span>happy customers</span></div>
+              <div><strong>24h</strong><span>fast delivery</span></div>
+              <div><strong>100%</strong><span>fresh guarantee</span></div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="banana-visual">🍌</div>
+            <h2>Today’s Best Seller</h2>
+            <p>Golden Banana Box — 12 handpicked premium bananas.</p>
+            <div class="price-row">
+              <span class="price">$9.99</span>
+              <button class="btn btn-primary add-to-cart" data-product="Golden Banana Box">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="shop">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Shop</p>
+            <h2>Pick your perfect banana box</h2>
+          </div>
+          <div class="products">
+            <article class="product-card">
+              <span class="badge">Popular</span>
+              <div class="product-icon">🍌</div>
+              <h3>Golden Banana Box</h3>
+              <p>12 ripe, sweet bananas ready for daily snacking.</p>
+              <div class="product-meta">
+                <span class="price">$9.99</span>
+                <button class="btn btn-primary add-to-cart" data-product="Golden Banana Box">Add</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <span class="badge">Family Pack</span>
+              <div class="product-icon">🍌🍌</div>
+              <h3>Banana Family Crate</h3>
+              <p>24 fresh bananas for busy homes, parties, and meal prep.</p>
+              <div class="product-meta">
+                <span class="price">$16.99</span>
+                <button class="btn btn-primary add-to-cart" data-product="Banana Family Crate">Add</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <span class="badge">Best for smoothies</span>
+              <div class="product-icon">🥤</div>
+              <h3>Smoothie Banana Bundle</h3>
+              <p>Bananas selected for creamy smoothies and protein shakes.</p>
+              <div class="product-meta">
+                <span class="price">$12.49</span>
+                <button class="btn btn-primary add-to-cart" data-product="Smoothie Banana Bundle">Add</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="why-us">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Why us</p>
+            <h2>Why customers love Banana Bliss</h2>
+          </div>
+          <div class="features">
+            <div class="feature">
+              <h3>Fresh selection</h3>
+              <p>Every order is packed with carefully selected bananas for better taste and texture.</p>
+            </div>
+            <div class="feature">
+              <h3>Flexible delivery</h3>
+              <p>Choose home delivery, office drop-off, or recurring weekly banana boxes.</p>
+            </div>
+            <div class="feature">
+              <h3>Wholesale friendly</h3>
+              <p>Need bananas for cafés, bakeries, or events? We support bulk orders too.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Reviews</p>
+            <h2>What people are saying</h2>
+          </div>
+          <div class="reviews">
+            <blockquote>
+              “The bananas arrived perfectly ripe and tasted amazing.”
+              <footer>— Mia</footer>
+            </blockquote>
+            <blockquote>
+              “I use the smoothie bundle every week. Super convenient.”
+              <footer>— Jordan</footer>
+            </blockquote>
+            <blockquote>
+              “Great for my café. Easy ordering and reliable delivery.”
+              <footer>— Alex</footer>
+            </blockquote>
+          </div>
+          <div class="feedback-layout">
+            <div class="feedback-panel">
+              <h3>Leave your feedback</h3>
+              <p class="feedback-copy">Customers can share their thoughts and see comments instantly on the page.</p>
+              <form id="feedbackForm" class="feedback-form">
+                <label>
+                  Your name
+                  <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required />
+                </label>
+                <label>
+                  Product
+                  <select id="productName" name="productName" required>
+                    <option value="Golden Banana Box">Golden Banana Box</option>
+                    <option value="Banana Family Crate">Banana Family Crate</option>
+                    <option value="Smoothie Banana Bundle">Smoothie Banana Bundle</option>
+                  </select>
+                </label>
+                <label>
+                  Rating
+                  <select id="rating" name="rating" required>
+                    <option value="5">5 stars</option>
+                    <option value="4">4 stars</option>
+                    <option value="3">3 stars</option>
+                    <option value="2">2 stars</option>
+                    <option value="1">1 star</option>
+                  </select>
+                </label>
+                <label>
+                  Comment
+                  <textarea
+                    id="comment"
+                    name="comment"
+                    rows="4"
+                    placeholder="Tell us what you think about our bananas..."
+                    required
+                  ></textarea>
+                </label>
+                <button type="submit" class="btn btn-primary">Post feedback</button>
+                <p id="feedbackMessage" class="feedback-message" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <div class="feedback-panel">
+              <div class="feedback-header">
+                <h3>Customer feedback</h3>
+                <span class="badge">Live comments</span>
+              </div>
+              <div id="feedbackList" class="feedback-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="contact">
+        <div class="container cta-box">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Ready to start selling bananas?</h2>
+            <p>
+              Replace the contact details below with your real business info and launch today.
+            </p>
+          </div>
+          <div class="contact-card">
+            <p><strong>Email:</strong> hello@bananabliss.com</p>
+            <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+            <p><strong>Location:</strong> Fresh Market Street, Banana City</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© 2026 Banana Bliss. All rights reserved.</p>
+        <p>Made with 🍌</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
