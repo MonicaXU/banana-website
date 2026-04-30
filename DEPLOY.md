@@ -1,50 +1,25 @@
-# Deploy Banana Bliss publicly
+# Deploy Banana Bliss as a static site
 
-## Important
+This project can now be deployed as a static site.
 
-This app currently stores comments in a local SQLite file:
+## What changed
 
-- `banana_bliss.db`
+- No backend is required for the website to run.
+- Customer feedback is saved with `localStorage`.
+- Comments persist in the same browser, but are not shared across different users or devices.
 
-That works great locally, but on many cloud hosts, local disk can be temporary.
+## Render static site setup
 
-## Public deployment option: Render
+Create a **Static Site** on Render and use:
 
-1. Upload this folder to GitHub.
-2. Create a new **Web Service** on Render.
-3. Connect your GitHub repo.
-4. Use these settings:
-   - **Runtime:** Python
-   - **Build Command:** `pip install -r requirements.txt`
-   - **Start Command:** `python server.py`
-5. Deploy.
+- **Build Command:** leave blank
+- **Publish Directory:** `.`
 
-## Environment variables
+## Important limitation
 
-Optional:
+Because this is now a static website:
 
-- `PORT` — provided automatically by most hosts
-- `HOST=0.0.0.0`
-- `DATABASE_PATH=/var/data/banana_bliss.db` if your host supports persistent disk
+- there is no real database
+- comments are stored only in each visitor's browser
 
-## Persistence warning
-
-If you deploy with plain SQLite and no persistent disk, customer comments may be lost after restarts or redeploys.
-
-For long-term public use, use one of these:
-
-- persistent disk + SQLite
-- PostgreSQL
-- Supabase
-
-## Health check
-
-The app exposes:
-
-- `/healthz`
-
-## Local run
-
-```bash
-python3 server.py
-```
+If you want shared public comments later, connect the site to a hosted backend such as Supabase or Firebase.
